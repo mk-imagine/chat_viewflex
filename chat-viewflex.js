@@ -140,6 +140,20 @@ const targetsToModify = [
 			totalModifications++;
 		},
 	},
+	{
+		name: "claudePageContainer",
+		classes: ["max-w-2xl", "top-5", "w-full"],
+		enabled: isClaude,
+		action: (element) => {
+			element.style.maxWidth = `${conversationWidth}rem`;
+			console.log(
+				`Modified 'claudePageContainer': ${element.tagName}#${
+					element.id || ""
+				}. Set max-width to ${conversationWidth}rem`
+			);
+			totalModifications++;
+		},
+	},
 ];
 
 // Function to check if an element has all the target classes
